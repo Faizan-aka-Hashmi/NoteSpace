@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@font-face {
+  font-family: 'Gilroy';
+  src: url(./Gilroy-Regular.ttf);
+}
+
+body {
+  font-family: 'Gilroy';
+}
+::selection{
+  color:rgb(225, 145, 47);
+}
